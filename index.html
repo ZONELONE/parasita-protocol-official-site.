@@ -1,97 +1,194 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ecosistema Finanziario PARASITA - MAMACOCO</title>
+    <title>PARASITA Ecosystem - Self-Funding Financial Protocol</title>
     <style>
-        /* Stili per un look professionale */
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; margin: 0; padding: 20px; color: #333; background-color: #f0f2f5; }
-        .container { max-width: 900px; margin: 40px auto; background: #fff; padding: 40px; border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.1); }
-        h1 { color: #1a73e8; border-bottom: 3px solid #1a73e8; padding-bottom: 15px; margin-bottom: 20px; text-align: center; }
-        h2 { color: #3c4043; margin-top: 35px; padding-bottom: 5px; border-bottom: 1px solid #e0e0e0; }
-        h3 { color: #5f6368; margin-top: 20px; }
-        .justification, .vision { background: #e8f0fe; padding: 15px; border-left: 5px solid #1a73e8; margin-top: 20px; font-style: italic; border-radius: 4px; }
-        ul { list-style-type: none; padding-left: 0; }
-        ul li { background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"><path fill="%231a73e8" d="M10 15.5l-5-5 1.41-1.41L10 12.6l7.59-7.59L19 6.41z"/></svg>') no-repeat left center; padding-left: 25px; margin-bottom: 10px; }
-        .resources-table { width: 100%; border-collapse: collapse; margin-top: 20px; }
-        .resources-table th, .resources-table td { border: 1px solid #ddd; padding: 12px; text-align: left; }
-        .resources-table th { background-color: #f1f3f4; font-weight: bold; }
-        .warning { background: #fce8e6; border: 1px solid #ea4335; padding: 15px; color: #ea4335; border-radius: 4px; margin-top: 20px; }
+        /* Modern, professional dark mode style */
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            line-height: 1.6; 
+            margin: 0; 
+            padding: 0;
+            color: #E0E0E0; 
+            background-color: #121212; 
+        }
+        .container { 
+            max-width: 1100px; 
+            margin: 40px auto; 
+            background: #1E1E1E; 
+            padding: 40px; 
+            border-radius: 12px; 
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4); 
+        }
+        h1 { 
+            color: #4CAF50; 
+            border-bottom: 3px solid #4CAF50; 
+            padding-bottom: 15px; 
+            margin-bottom: 25px; 
+            text-align: center;
+            font-size: 2.5em;
+        }
+        h2 { 
+            color: #BBDEFB; 
+            margin-top: 40px; 
+            padding-bottom: 8px; 
+            border-bottom: 1px solid #333; 
+            font-size: 1.8em;
+        }
+        h3 { 
+            color: #A5D6A7; 
+            margin-top: 25px; 
+        }
+        .justification, .investment-focus { 
+            background: #252525; 
+            padding: 20px; 
+            border-left: 5px solid #4CAF50; 
+            margin-top: 20px; 
+            font-style: italic; 
+            border-radius: 6px; 
+        }
+        .token-section {
+            display: flex;
+            gap: 30px;
+            margin-top: 30px;
+            flex-wrap: wrap; 
+        }
+        .token-info, .token-chart {
+            flex: 1;
+            min-width: 300px; 
+        }
+        .chart-placeholder iframe {
+            width: 100%;
+            height: 400px;
+            border: none;
+            border-radius: 4px;
+        }
+        .resources-table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            margin-top: 30px; 
+        }
+        .resources-table th, .resources-table td { 
+            border: 1px solid #333; 
+            padding: 15px; 
+            text-align: left; 
+        }
+        .resources-table th { 
+            background-color: #252525; 
+            font-weight: bold; 
+            color: #E0E0E0;
+        }
+        ul { list-style-type: disc; margin-left: 20px; }
+        
     </style>
 </head>
 <body>
 
 <div class="container">
-    <h1>Ecosistema Finanziario di TRIBUTO & UTILITY</h1>
+    <h1>PARASITA ECOSYSTEM: Self-Funding DeFi on Polygon</h1>
     
-    <h2>1. PARASITA Protocol: Il Motore di Autofinanziamento (Tributo)</h2>
-    
-    <p><strong>Identità e Giustificazione del Nome (per i Requisiti di Compliance):</strong></p>
     <div class="justification">
-        **PARASITA** è il Protocollo di base, progettato come un sistema finanziario deflazionistico sulla rete Polygon. Il nome è stato scelto per rappresentare metaforicamente il meccanismo di **Tributo**: il protocollo "si nutre" del volume di *trading* della sua stessa *coin* per generare capitale liquido, supportando in modo automatico e continuativo l'ecosistema. L'intento è puramente concettuale e finanziario.
+        <h2>Compliance Statement & Name Justification</h2>
+        <p>The **PARASITA Protocol** name is chosen as a metaphor for a self-sustaining financial mechanism. Analogous to an economic parasite, the protocol transparently utilizes its own trading volume through a **Tribute (Tax)** to generate internal liquidity (Owner Fee) for strategic operations and funding, ensuring perpetual scarcity via **Burn** (1.5%). This structure is designed for efficiency and independence on the Polygon Network.</p>
     </div>
 
-    <h3>Utilità: Funzione del Tributo</h3>
-    <p>Il meccanismo del Tributo (3% su ogni transazione) garantisce un flusso di cassa costante per due scopi:</p>
-    <ul>
-        <li>**1.5% Owner Fee (Tesoro):** Finanzia le strategie di *market making* (gestite da bot come *ChaosProbabilityTradingBot* e *TeoriaDelCaosBot*) e gli obiettivi di sviluppo.</li>
-        <li>**1.5% Burn Fee (Deflazione):** Riduzione permanente dell'offerta totale, aumentando la scarsità di PARASITA nel tempo.</li>
-    </ul>
-
-    <h2>2. MAMACOCO Token: La Utility Coin (Liquidity Bridge)</h2>
+    <h2>1. PARASITA Protocol ($PARASITA$)</h2>
     
-    <h3>Utilità: Ruolo e Scopo</h3>
-    <p>MAMACOCO è la *Utility Coin* dell'ecosistema, focalizzata su:</p>
-    <ul>
-        <li>**Liquidity Bridge:** Serve come *asset* principale per la creazione e la profondità della *pool* di liquidità LP, facilitando gli scambi e la stabilità dei prezzi.</li>
-        <li>**Gateway Finanziario:** Rappresenta il punto d'ingresso e d'uscita per il capitale, garantendo liquidità efficiente per le operazioni di *buyback* finanziate da PARASITA.</li>
-        <li>**Governance (Futura):** Progettato per essere il token di *governance* o *utility* per future implementazioni di protocollo.</li>
-    </ul>
-
-    <h2>3. Interconnessione e Visione Futura</h2>
+    <div class="token-section">
+        <div class="token-info">
+            <h3>Utility and Core Function: The Tribute Engine</h3>
+            <p>PARASITA is the deflationary core of the ecosystem. Its mandatory 3% transaction fee is split:</p>
+            <ul>
+                <li>**1.5% Owner Fee (Treasury):** Dedicated to funding proprietary algorithmic trading strategies (managed by bots like *ChaosProbabilityTradingBot* and *TeoriaDelCaosBot*) and market stability operations.</li>
+                <li>**1.5% Burn Fee (Deflation):** Permanently removed from circulation, continuously enhancing token scarcity.</li>
+            </ul>
+        </div>
+        <div class="token-chart">
+            <h3>Live Trading Chart: $PARASITA$</h3>
+            <div class="chart-placeholder">
+                <iframe src="https://coinbrain.com/embed/chart/polygon/0x401cd9b24A3940333057242485fDed833A04ad52" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
     
-    <h3>Il Legame Finanziario LP</h3>
-    <p>L'ecosistema è interconnesso attraverso la *Pool* di Liquidità LP, dove **MAMACOCO e PARASITA** sono *paired* (accoppiati). Questo assicura che il capitale generato dal Tributo di PARASITA possa essere utilizzato direttamente per sostenere la liquidità e il prezzo di MAMACOCO, e viceversa, creando un circuito finanziario chiuso e auto-sostenibile.</p>
+    <h2>2. Mama Coco Meme Coin ($MAMACOCO$)</h2>
+    
+    <div class="token-section">
+        <div class="token-info">
+            <h3>Utility and Role: The Liquidity Bridge</h3>
+            <p>MAMACOCO serves as the primary *utility token* for the ecosystem, focused on liquidity and capital efficiency:</p>
+            <ul>
+                <li>**Liquidity Bridge:** MAMACOCO is the paired asset in the main LP pool with PARASITA, providing deep liquidity and facilitating robust exchange rates.</li>
+                <li>**Staking & Vault Utility (Future):** Planned for integration into staking and yield generation vaults to reward long-term holders.</li>
+                <li>**Financial Gateway:** Acts as the primary mechanism for the PARASITA Treasury to execute *buyback* and *liquidity management* operations.</li>
+            </ul>
+        </div>
+        <div class="token-chart">
+            <h3>Live Trading Chart: $MAMACOCO$</h3>
+            <div class="chart-placeholder">
+                <iframe src="https://coinbrain.com/embed/chart/polygon/0x77Ab934b3f07FDfb1E14e223F2A73C69196B61d7" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+    
+    <h2>3. LP Pool & Future Investment Focus</h2>
 
-    <h3>Visione (Roadmap Professionale)</h3>
-    <div class="vision">
-        La nostra visione è sviluppare un ecosistema finanziario *on-chain* che non dipenda da capitali esterni, ma che si autofinanzi in modo sostenibile. I prossimi passi includono:
+    <div class="token-section">
+        <div class="token-info">
+            <h3>LP Pool: PARASITA / MAMACOCO Liquidity Actions</h3>
+            <p>The coupling of the two tokens ensures a closed financial loop. All trading actions (including ApeSwap) are linked to this pool, meaning PARASITA's generated Treasury is used to reinforce MAMACOCO's price and vice-versa, creating an auto-balancing, self-sustaining system.</p>
+        </div>
+        <div class="token-chart">
+            <h3>ApeSwap Liquidity Chart</h3>
+            <div class="chart-placeholder">
+                <iframe src="https://coinbrain.com/embed/chart/polygon/0xE63cDbAAC82A48fBC9BcE08F81C14375481d0819" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <div class="investment-focus">
+        <h2>Investment Focus & Professional Roadmap</h2>
         <ol>
-            <li>Implementazione completa dei sistemi di *Market Making* proprietari per massimizzare il ritorno sul Tesoro del Tributo.</li>
-            <li>Integrazione di servizi di *utility* per MAMACOCO (staking o *vault*).</li>
-            <li>Espansione del *team* per garantire lo sviluppo continuativo e la trasparenza.</li>
+            <li>**Algorithmic Treasury Management:** Fully deploy proprietary *Market Making* systems to maximize returns and efficiently stabilize token prices.</li>
+            <li>**MAMACOCO Utility Expansion:** Launch Staking/Farming vaults to increase the utility and demand for the MAMACOCO token.</li>
+            <li>**Security & Compliance:** Ongoing audits and compliance checks to maintain transparency and trustworthiness within the Polygon ecosystem.</li>
         </ol>
     </div>
 
-    <h2>Risorse Ufficiali e Compliance</h2>
+    <h2>Official Resources & Compliance Details</h2>
     <table class="resources-table">
         <thead>
             <tr>
-                <th>Progetto</th>
-                <th>Dettaglio Contratto (Polygon)</th>
+                <th>Project / Resource</th>
+                <th>Contract / Official Link (Polygon)</th>
             </tr>
         </thead>
         <tbody>
             <tr>
-                <td><strong>PARASITA Protocol</strong></td>
-                <td><code>0x401cd9b24A3940333057242485fDed833a40ad52</code></td>
+                <td><strong>PARASITA Protocol Contract</strong></td>
+                <td><code>0x401cd9b24A3940333057242485fDed833A04ad52</code></td>
             </tr>
             <tr>
-                <td><strong>MAMACOCO Token</strong></td>
-                <td><strong>[INSERISCI CONTRATTO MAMACOCO]</strong></td>
+                <td><strong>MAMACOCO Token Contract</strong></td>
+                <td><code>0x77Ab934b3f07FDfb1E14e223F2A73C69196B61d7</code></td>
             </tr>
              <tr>
-                <td><strong>Link alla Pool LP MAMACOCO/PARASITA</strong></td>
-                <td><strong>[INSERISCI LINK ALLA POOL LP SU DEX]</strong></td>
+                <td>**Official LP Pool Contract (APE-LP)**</td>
+                <td><code>0xE63cDbAAC82A48fBC9BcE08F81C14375481d0819</code></td>
+            </tr>
+             <tr>
+                <td>**Official LP Pool Link (ApeSwap)**</td>
+                <td><strong>[INSERT OFFICIAL APESWAP LP LINK]</strong></td>
             </tr>
             <tr>
-                <td><strong>Codice Sorgente (GitHub)</strong></td>
-                <td><strong>[INSERISCI IL TUO LINK GITHUB UFFICIALE]</strong></td>
+                <td>**Code Source (GitHub)**</td>
+                <td><strong>[INSERT YOUR OFFICIAL GITHUB LINK]</strong></td>
             </tr>
             <tr>
-                <td><strong>Contatto Ufficiale (Compliance)</strong></td>
-                <td><strong>[INSERISCI EMAIL DI CONTATTO UFFICIALE]</strong></td>
+                <td>**Official Compliance Contact**</td>
+                <td><strong>[INSERT OFFICIAL CONTACT EMAIL]</strong></td>
             </tr>
         </tbody>
     </table>
